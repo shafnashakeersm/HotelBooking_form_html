@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking</title>
+</head>
+
+<body style="background:#e6ebf6; margin:0;">
+
+  <!-- Header -->
+  <header style="background:#002b5b; color:white; padding:25px; text-align:center;">
+    <h1 style="margin:0;">Hotel Paradise</h1>
+    <p style="margin:0; font-size:18px;">Luxury Stay • Best Comfort • Affordable Price</p>
+  </header>
+
+  <!-- Main Container -->
+  <div style="max-width:900px; margin:40px auto; background:white; padding:30px; border-radius:10px;">
+
+    <!-- Hotel Image -->
+    <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg" 
+         style="width:100%; border-radius:2px; margin-bottom:25px;"alt="Hotel Image">
+
+    <h2 style="text-align:center; margin-bottom:5px;">Hotel Booking Form</h2>
+    <p style="text-align:center; margin-top:0; color:gray;">Fill the details to reserve your room</p>
+    <hr style="margin:20px 0;">
+
+    <!-- Booking Form -->
+    <form>
+
+      <!-- Guest Name -->
+      <label ><strong>Guest Name</strong></label><br>
+      <input type="text" placeholder="Enter full name"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+
+      <!-- Email -->
+      <label><strong>Email Address</strong></label><br>
+      <input type="email" placeholder="Enter email"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+
+      <!-- Phone -->
+      <label><strong>Phone Number</strong></label><br>
+      <input type="tel" placeholder="Enter phone number"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+
+      <!-- Check In -->
+      <label><strong>Check-In Date</strong></label><br>
+      <input type="date"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+
+      <!-- Check Out -->
+      <label><strong>Check-Out Date</strong></label><br>
+      <input type="date"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+
+      <!-- Room Types -->
+      <label ><strong>Select Room Type</strong></label><br>
+      <select style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+        <option>Standard Room - ₹2000 / night</option>
+        <option>Deluxe Room - ₹3500 / night</option>
+        <option>Super Deluxe - ₹5000 / night</option>
+        <option>Suite - ₹8000 / night</option>
+      </select>
+
+      <!-- Guests -->
+      <label><strong>Number of Guests</strong></label><br>
+      <input type="number" min="1" max="10" value="1"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 20px;">
+
+      <!-- Special Requests -->
+      <label><strong>Special Requests</strong></label><br>
+      <textarea placeholder="Any special instructions..." rows="4"
+        style="width:100%; padding:12px; border-radius:5px; border:1px solid #ccc; margin:10px 0 25px;">
+      </textarea>
+
+      <!-- Submit Button -->
+      <button type="submit"
+        style="width:100%; background:#002b5b; color:white; font-size:18px;
+        padding:14px;  border-radius:5px; cursor:pointer;">
+        Confirm Booking
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- Footer -->
+  <footer style="background:#002b5b; text-align:center; color:white; padding:12px; margin-top:40px;">
+    <p style="margin:0;">©  Hotel Paradise. Welcome.</p>
+  </footer>
+
+</body>
+</html>
